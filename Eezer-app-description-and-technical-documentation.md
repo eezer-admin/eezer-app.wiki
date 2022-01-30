@@ -6,8 +6,6 @@ The app heavily relies on [Context – React](https://reactjs.org/docs/context.h
 Navigation is done using [React Navigation 6](https://reactnavigation.org/) with a [Drawer Navigator](https://reactnavigation.org/docs/drawer-based-navigation). 
 
 ## Authentication
-The authentication in the app heavily relies on [React Context](https://reactjs.org/docs/context.html).
-
 The authenticated user is stored in the local AsyncStorage in order to be persisted when the app is shut down, without having to make a new network request to the backend.
 When the app loads, the local storage is checked to see if the user exists. If so, it is assigned to the AuthContext which makes it available all throughout the app.
 If not, the login screen is loaded and the user has to sign in. When they do, a network request is sent to the backend (using the `clients/EezerClient` class) and an access token is returned. If successful, we also make a network request to get the full profile details. Once that is done, the user is persisted in the local storage and assigned to the AuthContext.
