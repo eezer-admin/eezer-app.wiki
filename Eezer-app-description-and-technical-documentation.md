@@ -18,3 +18,6 @@ Localization (translating strings) in the app is done using the [i18n-js](https:
 The device locale is determined on app load and assigned to LanguageContext to make it available all throughout the app.
 
 We also have a small wrapper method for translating strings, `__([string goes here])`. This method will attempt to find the translation or fall back to the input string.
+
+## Error reporting
+We have error reporting set up using Bugsnag. This means app crashes and errors will automatically be tracked including a stack trace and context details. This is currently set up using Mattias' custom account, in the long run that should probably be changed to Eezer.
