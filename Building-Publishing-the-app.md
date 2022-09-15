@@ -3,5 +3,5 @@ First, make sure you read the prerequisites and introduction to [Expo EAS](https
 
 # Creating an installable APK
 ```bash
-eas build -p android --profile preview
+expo login && eas build -p android --profile preview
 ```
